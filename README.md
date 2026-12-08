@@ -91,25 +91,12 @@ All suggestions are appreciated. However, submitting a feature request does not 
 | 🌐 `networking` | Connection and synchronization issues |
 | ⚡ `performance` | FPS, optimization or memory issues |
 | 🎨 `graphics` | Visual and rendering issues |
-| 🖥️ `ui-ux` | User interface and user experience |
-| 🔊 `audio` | Music and sound effects |
-| 🚒 `vehicles` | Fire truck and vehicle mechanics |
 | 🧯 `physics` | Physics and equipment interactions |
 | 🔥 `missions` | Emergency and rescue missions |
 | 🌍 `localization` | Translation and language issues |
 | ❓ `question` | General questions |
 | 🔁 `duplicate` | Previously reported issue |
 
-## 📊 Development Status
-
-| Status | Meaning |
-|---|---|
-| ⚪ Under Review | Awaiting investigation |
-| 🟣 Accepted | Confirmed or approved |
-| 🟡 In Progress | Currently being developed |
-| 🔵 Testing | Awaiting verification |
-| 🟢 Resolved | Implemented or fixed |
-| 🔴 Closed | Duplicate, declined or no longer applicable |
 
 ## 🗺️ Development Roadmap
 
